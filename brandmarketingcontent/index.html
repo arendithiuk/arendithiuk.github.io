@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天天入逼天天干_品牌营销策划_数字内容运营</title>
+<meta name="description" content="天天入逼天天干品牌官方网站，专注品牌营销策划与数字内容运营，提供策略咨询、内容生产、社群增长与数据复盘服务，助力企业稳增长。">
+<meta name="keywords" content="天天入逼天天干,品牌营销策划,数字内容运营">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="天天入逼天天干_品牌营销策划_数字内容运营">
+<meta property="og:description" content="天天入逼天天干品牌官方网站，专注品牌营销策划与数字内容运营，提供策略咨询、内容生产、社群增长与数据复盘服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天天入逼天天干",
+  "url": "https://www.example.com/",
+  "description": "天天入逼天天干品牌官方网站，专注品牌营销策划与数字内容运营。",
+  "foundingDate": "2016",
+  "areaServed": "中国",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-000-0000",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#14425f;
+  --brand-soft:#e6eef5;
+  --accent:#e0762f;
+  --accent-soft:#fdf0e6;
+  --ink:#1c2530;
+  --ink-2:#4a5866;
+  --line:#d9e2ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,66,95,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:hover{background:#d8e6f1;}
+.main-nav ul{display:flex;gap:.3rem;align-items:center;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none;}
+.main-nav a.is-active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 78% 12%,rgba(224,118,47,.18),transparent 62%),
+    linear-gradient(150deg,#14425f 0%,#1f5f8b 55%,#2b7aa6 100%);
+  color:#fff;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4.2rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.2rem);letter-spacing:.01em;margin-bottom:.5em;}
+.hero h1 small{display:block;font-size:.42em;font-weight:600;letter-spacing:.16em;color:#bcd8ea;margin-bottom:.8em;}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#dbe9f4;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(224,118,47,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(224,118,47,.42);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;}
+.btn:focus-visible{outline:3px solid #ffd9b8;outline-offset:2px;}
+.hero-card{
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;}
+.hero-figures{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center;}
+.hero-figures b{display:block;font-size:clamp(1.1rem,2vw,1.5rem);color:#fff;}
+.hero-figures span{font-size:.78rem;color:#bcd8ea;}
+
+/* sections */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0;}
+.sec-head{max-width:56em;margin-bottom:2rem;}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.2em;color:var(--accent);
+  font-weight:700;margin-bottom:.6em;text-transform:uppercase;
+}
+.sec-head p{color:var(--ink-2);}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(20,66,95,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd3e4;}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.9rem;font-size:1rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0;}
+
+/* service detail */
+.svc-list{display:grid;gap:1rem;}
+.svc-item{
+  display:grid;grid-template-columns:72px 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.4rem;transition:box-shadow .22s ease,border-color .22s ease,transform .22s ease;
+}
+.svc-item:hover{box-shadow:var(--shadow);border-color:#bcd3e4;transform:translateX(4px);}
+.svc-index{font-size:1.6rem;font-weight:800;color:var(--brand-soft);-webkit-text-stroke:1px #b9d0e2;line-height:1;}
+.svc-item h3{margin-bottom:.3rem;}
+.svc-item p{margin:0;color:var(--ink-2);font-size:.96rem;}
+
+/* filter + news */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,95,139,.15);}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag{
+  padding:.38rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .18s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.tag:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1.2rem;}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;
+}
+.news-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.news-card figure{margin:0;overflow:hidden;}
+.news-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.news-card:hover img{transform:scale(1.06);}
+.news-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.news-tag{font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:.08em;}
+.news-body h3{font-size:1.02rem;margin:0;}
+.news-body p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.news-meta{display:flex;gap:.8rem;font-size:.78rem;color:#7a8a99;margin-top:auto;padding-top:.4rem;}
+.news-meta .like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .7rem;
+  font-size:.78rem;cursor:pointer;color:var(--ink-2);transition:all .18s ease;
+}
+.news-meta .like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.news-meta .like-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#b65515;font-weight:700;}
+.empty-hint{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* about */
+.about{background:linear-gradient(180deg,#eef4f9,#f6f9fc);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.about img{border-radius:18px;box-shadow:var(--shadow);}
+.checklist li{padding-left:1.6rem;position:relative;margin-bottom:.55rem;color:var(--ink-2);}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+
+/* stats band */
+.band{background:var(--brand-deep);color:#fff;}
+.band .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:1.4rem;text-align:center;}
+.band .stats b{display:block;font-size:clamp(1.6rem,3.4vw,2.4rem);color:#fff;}
+.band .stats span{color:#a9c8dd;font-size:.9rem;}
+.band h2{color:#fff;}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:60em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .plus{flex:0 0 auto;color:var(--brand);font-weight:700;transition:transform .25s ease;}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;padding:0 1.2rem;}
+.faq-item.is-open .faq-a{max-height:320px;padding:0 1.2rem 1.1rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* contact */
+.contact{background:#fff;}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);}
+form .row{margin-bottom:1rem;}
+form label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.35rem;color:var(--ink-2);}
+form input,form textarea,form select{
+  width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;background:#fbfdff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+form input:focus,form textarea:focus,form select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,95,139,.14);}
+form textarea{min-height:118px;resize:vertical;}
+.form-note{font-size:.85rem;color:var(--ink-2);margin-top:.7rem;}
+.form-status{display:none;margin-top:.8rem;padding:.7rem .9rem;border-radius:10px;background:var(--brand-soft);color:var(--brand-deep);font-size:.9rem;font-weight:600;}
+.form-status.is-visible{display:block;}
+.contact-side{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;}
+.contact-side dt{font-weight:700;color:var(--brand-deep);font-size:.92rem;margin-top:1rem;}
+.contact-side dt:first-child{margin-top:0;}
+.contact-side dd{margin:.15rem 0 0;color:var(--ink-2);font-size:.92rem;}
+
+/* footer */
+.site-footer{background:#10263a;color:#a9c0d2;padding:2.6rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer a{color:#a9c0d2;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.9rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7f9ab0;}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);z-index:99;
+  background:#10263a;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+#toast.is-visible{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.6rem;z-index:60;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;place-items:center;
+  box-shadow:0 8px 22px rgba(20,66,95,.32);transition:transform .2s ease,background .2s ease;
+}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+#toTop.is-visible{display:grid;}
+#toTop:focus-visible{outline:3px solid #ffd9b8;outline-offset:2px;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .about-grid,.contact-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(20,66,95,.12);
+  }
+  .main-nav.is-open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem;}
+  .main-nav a{padding:.75rem .9rem;border-radius:10px;}
+  .svc-item{grid-template-columns:1fr;gap:.5rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-figures{grid-template-columns:repeat(3,1fr);}
+  .band .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:420px){
+  .band .stats{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="天天入逼天天干 首页"><span class="dot" aria-hidden="true"></span>天天入逼天天干</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#advantage">核心优势</a></li>
+        <li><a href="#service">服务内容</a></li>
+        <li><a href="#insights">行业洞察</a></li>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">在线咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1><small>BRAND MARKETING &amp; CONTENT OPERATION</small>天天入逼天天干 品牌营销策划与数字内容运营服务商</h1>
+        <p class="lead">天天入逼天天干以策略为骨、内容为血，为成长型企业搭建可复用的营销体系。从品牌定位、内容生产到社群增长与数据复盘，我们帮助客户在复杂市场中持续获得稳定增长。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#service">查看服务内容</a>
+          <a class="btn btn-ghost" href="#insights">阅读行业洞察</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="天天入逼天天干营销团队围绕品牌策划方案进行讨论" width="900" height="600" loading="eager">
+        <figcaption>
+          <div class="hero-figures">
+            <div><b>9年</b><span>行业深耕</span></div>
+            <div><b>420+</b><span>服务项目</span></div>
+            <div><b>96%</b><span>客户续约率</span></div>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="advantage">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Core Advantages</span>
+        <h2>为什么选择天天入逼天天干</h2>
+        <p>我们把营销动作拆解成可执行、可衡量、可复盘的模块，让每一次内容与活动投入都能被追踪，避免预算被无效消耗。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>策略先行</h3>
+          <p>先做人群与赛道判断，再谈内容与投放。天天入逼天天干坚持以定位结论指导执行，减少反复试错带来的成本损耗。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>内容工业化</h3>
+          <p>建立选题库、脚本模板与审核流程，让内容产能稳定输出，日更、周更节奏清晰可控，团队协作效率显著提升。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>增长可量化</h3>
+          <p>以获客成本、留资率、复购率等真实指标检验效果，每周输出数据简报，及时调整渠道与素材组合。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>长期陪跑</h3>
+          <p>项目交付不是终点。天天入逼天天干提供季度复盘与团队培训，帮助客户建立自己的运营能力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Services</span>
+        <h2>天天入逼天天干的服务内容</h2>
+        <p>面向不同成长阶段的企业，我们提供四个相互衔接的服务模块，既可单独交付，也可组合成完整的年度营销方案。</p>
+      </div>
+      <div class="svc-list">
+        <article class="svc-item">
+          <div class="svc-index" aria-hidden="true">1</div>
+          <div>
+            <h3>品牌定位与年度传播策略</h3>
+            <p>通过行业扫描、竞品拆解与用户访谈，明确品牌的核心主张与差异化卖点，并输出年度传播节奏表，涵盖重点节点、内容主题与渠道配比，让全年营销活动有章可循。</p>
+          </div>
+        </article>
+        <article class="svc-item">
+          <div class="svc-index" aria-hidden="true">2</div>
+          <div>
+            <h3>数字内容生产与运营</h3>
+            <p>覆盖图文、短视频、直播脚本与公众号专栏的完整内容链路。天天入逼天天干的内容小组按周产出选题与素材，配合发布排期与评论区维护，持续积累品牌内容资产。</p>
+          </div>
+        </article>
+        <article class="svc-item">
+          <div class="svc-index" aria-hidden="true">3</div>
+          <div>
+            <h3>社群搭建与私域增长</h3>
+            <p>设计从公域引流到私域留存的用户路径，搭建社群分层运营机制，配合会员权益与周期性活动，提升用户活跃度与复购意愿，让增长具备长期可持续性。</p>
+          </div>
+        </article>
+        <article class="svc-item">
+          <div class="svc-index" aria-hidden="true">4</div>
+          <div>
+            <h3>数据分析与效果复盘</h3>
+            <p>统一数据口径，建立渠道效果看板，识别高性价比流量来源并优化预算分配。每月提供复盘报告与优化建议，帮助管理层看清每一笔投入的去向与回报。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-label="服务数据概览">
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:1.6rem;">
+        <span class="eyebrow" style="color:#ffb27a;">Data Overview</span>
+        <h2>用数据说话的服务成绩</h2>
+      </div>
+      <div class="stats">
+        <div><b>420+</b><span>累计交付项目</span></div>
+        <div><b>1800万</b><span>内容累计曝光</span></div>
+        <div><b>32%</b><span>平均获客成本下降</span></div>
+        <div><b>96%</b><span>年度客户续约率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insights</span>
+        <h2>行业洞察与实战笔记</h2>
+        <p>这里记录天天入逼天天干在真实项目中验证过的经验，支持按主题筛选与关键词检索，帮助读者快速找到可参考的执行方法。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="newsSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索洞察文章</label>
+          <input id="newsSearch" type="search" placeholder="输入关键词，如 内容、社群、复盘" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="按主题筛选">
+          <button class="tag is-active" data-filter="all" type="button">全部</button>
+          <button class="tag" data-filter="strategy" type="button">品牌策略</button>
+          <button class="tag" data-filter="content" type="button">内容运营</button>
+          <button class="tag" data-filter="growth" type="button">社群增长</button>
+          <button class="tag" data-filter="data" type="button">数据复盘</button>
+        </div>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-cat="strategy" data-text="品牌定位 差异化 卖点 定位方法">
+          <figure><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="品牌定位工作坊中梳理差异化卖点的白板记录" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <span class="news-tag">品牌策略</span>
+            <h3>品牌定位的三个常见误区</h3>
+            <p>把产品功能当品牌主张、把同行口号当差异化、把一次性活动当长期策略，是定位工作中最高频的三类偏差。</p>
+            <div class="news-meta">
+              <span>2026-12-08</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">赞 <span class="like-count">28</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="content" data-text="内容运营 选题库 脚本 排期 产能">
+          <figure><img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=700&q=70" alt="内容运营团队在电脑前编排选题与发布排期" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <span class="news-tag">内容运营</span>
+            <h3>如何搭建可持续的内容选题库</h3>
+            <p>从用户问题清单出发，按场景、痛点与决策阶段分类，再用脚本模板固化为可复用的生产流程。</p>
+            <div class="news-meta">
+              <span>2026-12-02</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">赞 <span class="like-count">41</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="growth" data-text="社群 私域 分层 活跃 复购">
+          <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="社群运营人员与用户在线交流运营机制" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <span class="news-tag">社群增长</span>
+            <h3>私域社群分层的四种实用模型</h3>
+            <p>按活跃度、消费阶段、内容偏好与地域组织用户，可以让有限的运营人力优先服务高价值人群。</p>
+            <div class="news-meta">
+              <span>2026-11-26</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">赞 <span class="like-count">33</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="data" data-text="数据复盘 指标 看板 转化 获客成本">
+          <figure><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="营销数据分析看板展示获客成本与转化率走势" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <span class="news-tag">数据复盘</span>
+            <h3>月度复盘必须盯住的五个指标</h3>
+            <p>获客成本、留资率、内容完播率、社群活跃度与复购率，构成一套能互相印证的复盘框架。</p>
+            <div class="news-meta">
+              <span>2026-11-18</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">赞 <span class="like-count">52</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="content" data-text="短视频 脚本 直播 素材 二次分发">
+          <figure><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=700&q=70" alt="短视频拍摄现场布置灯光与脚本镜头" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <span class="news-tag">内容运营</span>
+            <h3>一次拍摄，多端分发的素材方法论</h3>
+            <p>以直播和短视频素材为基础做二次剪辑，把同一场内容拆成多个传播版本，降低单条内容成本。</p>
+            <div class="news-meta">
+              <span>2026-11-09</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">赞 <span class="like-count">26</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="strategy" data-text="年度传播 节奏 节点 预算 配比">
+          <figure><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="团队规划年度传播节奏与预算配比的会议场景" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <span class="news-tag">品牌策略</span>
+            <h3>年度传播节奏表的编制要点</h3>
+            <p>把预算按季度、节点与渠道拆开，提前锁定内容主题，让团队在旺季到来之前完成素材储备。</p>
+            <div class="news-meta">
+              <span>2026-10-30</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">赞 <span class="like-count">19</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的文章，请更换关键词或切换主题标签。</p>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="sec-head" style="margin-bottom:1.2rem;">
+          <span class="eyebrow">About Us</span>
+          <h2>关于天天入逼天天干</h2>
+        </div>
+        <p>天天入逼天天干成立于2016年，是一支由策略顾问、内容编辑与数据分析师组成的营销服务团队。我们相信，好的品牌传播不是靠一次爆点，而是靠长期稳定的内容积累与清晰的用户理解。</p>
+        <p>九年间，我们服务过消费品、教育培训、本地生活与企业服务等多个领域，逐步形成了一套从定位到复盘的标准方法。团队坚持“先诊断、后开方”，每一次合作都从真实的业务问题出发。</p>
+        <ul class="checklist">
+          <li>专属项目组对接，策略、内容与数据分工明确</li>
+          <li>周报机制透明化，进度与效果双向可见</li>
+          <li>可复用模板与培训交付，帮助客户沉淀内部能力</li>
+          <li>季度复盘会议，动态调整下一阶段目标与预算</li>
+        </ul>
+      </div>
+      <figure style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="天天入逼天天干团队成员在办公室协同推进营销项目" width="900" height="620" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于合作流程、交付方式与效果评估，这里汇总了客户最常提出的问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">合作周期一般需要多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>标准项目周期为三个月起步，包含前期诊断、策略输出与首月执行。年度合作客户可按季度滚动复盘，并根据业务节奏灵活调整重点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">你们如何衡量营销效果？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>天天入逼天天干会在项目启动时与客户共同确定核心指标，通常包括获客成本、留资数量、内容曝光与转化率，并以周为单位披露数据变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持只做内容生产模块？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。四个服务模块均可独立交付。如果客户已有成熟策略，我们可以只承接内容生产与发布运营，并按约定的产能与质量标准交付。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">项目过程中如何沟通与对接？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每个项目配备专属对接人，建立线上协作群与共享文档，重要节点召开线上会议。所有稿件与素材在发布前都会经过客户确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contact</span>
+        <h2>在线咨询与合作预约</h2>
+        <p>填写您的需求，天天入逼天天干的顾问会在一个工作日内与您联系，提供初步诊断建议。</p>
+      </div>
+      <div class="contact-grid">
+        <form id="contactForm" novalidate>
+          <div class="row">
+            <label for="cName">您的称呼</label>
+            <input id="cName" name="name" type="text" placeholder="请输入姓名或称呼" required>
+          </div>
+          <div class="row">
+            <label for="cPhone">联系方式</label>
+            <input id="cPhone" name="phone" type="tel" placeholder="手机号或邮箱" required>
+          </div>
+          <div class="row">
+            <label for="cTopic">关注方向</label>
+            <select id="cTopic" name="topic">
+              <option value="品牌定位与年度传播策略">品牌定位与年度传播策略</option>
+              <option value="数字内容生产与运营">数字内容生产与运营</option>
+              <option value="社群搭建与私域增长">社群搭建与私域增长</option>
+              <option value="数据分析与效果复盘">数据分析与效果复盘</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="cMsg">需求描述</label>
+            <textarea id="cMsg" name="message" placeholder="请简要描述您的业务现状与希望解决的问题"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-note">我们承诺不向第三方泄露您的联系信息，仅用于本次咨询回访。</p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-side">
+          <dl>
+            <dt>咨询热线</dt>
+            <dd>400-000-0000（工作日 9:00–18:00）</dd>
+            <dt>商务邮箱</dt>
+            <dd>hello@brandmarketing.example</dd>
+            <dt>办公地址</dt>
+            <dd>杭州市滨江区创意产业园 B 座 12 层</dd>
+            <dt>服务区域</dt>
+            <dd>全国范围远程协作，长三角地区可上门沟通</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>天天入逼天天干</h4>
+        <p>专注品牌营销策划与数字内容运营，为企业提供从策略到执行的完整增长方案。</p>
+      </div>
+      <div>
+        <h4>服务导航</h4>
+        <ul>
+          <li><a href="#advantage">核心优势</a></li>
+          <li><a href="#service">服务内容</a></li>
+          <li><a href="#insights">行业洞察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">在线咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li><a href="tel:4000000000">400-000-0000</a></li>
+          <li><a href="mailto:hello@brandmarketing.example">hello@brandmarketing.example</a></li>
+          <li>杭州市滨江区创意产业园 B 座</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天天入逼天天干 版权所有</span>
+      <span>品牌营销策划 · 数字内容运营 · 社群增长</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-visible'); }, 2200);
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 洞察筛选：标签 + 搜索 */
+  var grid = document.getElementById('newsGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.news-card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('newsSearch');
+  var tagBar = document.getElementById('tagBar');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var textOk = !q || card.dataset.text.toLowerCase().indexOf(q) !== -1 || card.querySelector('h3').textContent.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(t){ t.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    activeFilter = btn.dataset.filter;
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim().length > 1){
+      var q = searchInput.value.trim().toLowerCase();
+      var hit = cards.some(function(card){
+        var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+        return catOk && (card.dataset.text.toLowerCase().indexOf(q) !== -1 || card.querySelector('h3').textContent.toLowerCase().indexOf(q) !== -1);
+      });
+      if(!hit){ showToast('未找到匹配内容，请更换关键词'); }
+    }
+  });
+
+  /* 点赞数字变化 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-like]');
+    if(!btn) return;
+    var countEl = btn.querySelector('.like-count');
+    var n = parseInt(countEl.textContent, 10) || 0;
+    var liked = btn.classList.toggle('is-liked');
+    btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    countEl.textContent = liked ? n + 1 : n;
+    if(liked){ showToast('已点赞，感谢支持'); }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 联系表单前端反馈 */
+  var form = document.getElementById('contactForm');
+  var status = document.getElementById('formStatus');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var phone = form.phone.value.trim();
+    if(!name || !phone){
+      status.textContent = '请先填写称呼与联系方式，方便顾问与您取得联系。';
+      status.classList.add('is-visible');
+      showToast('请补全必填信息');
+      return;
+    }
+    status.textContent = '提交成功，天天入逼天天干的顾问将在一个工作日内与您联系。';
+    status.classList.add('is-visible');
+    showToast('需求已提交');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('is-visible', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
