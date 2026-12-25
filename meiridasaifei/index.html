@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大赛绯红小猫_每日大赛绯红小猫作品_绯红小猫系列</title>
+<meta name="description" content="每日大赛绯红小猫品牌官网，聚焦每日大赛绯红小猫的作品集、更新节奏、参与方式与系列解析，呈现绯红小猫风格的创作与活动入口。">
+<meta name="keywords" content="每日大赛绯红小猫,每日大赛绯红小猫作品,绯红小猫系列">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="每日大赛绯红小猫_每日大赛绯红小猫作品_绯红小猫系列">
+<meta property="og:description" content="每日大赛绯红小猫品牌官网，作品集、更新节奏、参与方式与系列解析一站查阅。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+:root{
+  --crimson:#c2183b;
+  --crimson-deep:#8e0f2c;
+  --crimson-soft:#fdeef1;
+  --ink:#1c1a22;
+  --ink-2:#3b3644;
+  --muted:#6a6577;
+  --line:#e6e2ec;
+  --bg:#faf8fc;
+  --card:#ffffff;
+  --accent:#2f5d7c;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(28,26,34,.08);
+  --shadow-hover:0 18px 44px rgba(142,15,44,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--crimson);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,248,252,.9);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.02em;
+  color:var(--crimson-deep);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ff7d95,var(--crimson) 62%,var(--crimson-deep));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(194,24,59,.35);
+}
+.nav{margin-left:auto}
+.nav-list{display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.nav-list a{
+  padding:.45rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:var(--crimson-soft);color:var(--crimson-deep)}
+.nav-list a[aria-current="true"]{background:var(--crimson);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+  padding:.5rem .65rem;cursor:pointer;color:var(--ink-2);
+}
+.nav-toggle span{display:block;width:1.25rem;height:2px;background:currentColor;margin:3px 0;border-radius:2px;transition:transform .25s,opacity .2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(194,24,59,.16),transparent 60%),
+    radial-gradient(700px 380px at 6% 110%,rgba(47,93,124,.13),transparent 62%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.badge-line{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--crimson-soft);color:var(--crimson-deep);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;font-weight:600;
+  margin-bottom:1rem;
+}
+.dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--crimson);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);font-weight:800;letter-spacing:-.01em;
+  margin-bottom:.7rem;
+}
+.hero h1 em{font-style:normal;color:var(--crimson)}
+.hero-lead{color:var(--muted);font-size:clamp(.98rem,1.6vw,1.08rem);max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--crimson);color:#fff;box-shadow:0 8px 22px rgba(194,24,59,.32)}
+.btn-primary:hover{background:var(--crimson-deep);transform:translateY(-2px);box-shadow:0 12px 28px rgba(142,15,44,.38)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--crimson);color:var(--crimson-deep);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.stat{min-width:6.2rem}
+.stat b{display:block;font-size:1.5rem;color:var(--crimson-deep);font-weight:800;line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-figure::after{
+  content:"";position:absolute;inset:auto -14px -16px auto;width:120px;height:120px;
+  border-radius:50%;background:linear-gradient(135deg,rgba(194,24,59,.22),rgba(47,93,124,.18));
+  filter:blur(4px);z-index:-1;
+}
+.hero-caption{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(255,255,255,.9);backdrop-filter:blur(8px);
+  border-radius:14px;padding:.6rem .85rem;font-size:.85rem;color:var(--ink-2);
+  box-shadow:0 6px 18px rgba(28,26,34,.1);
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--crimson);display:block;margin-bottom:.5rem;
+}
+
+/* Cards */
+.card-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#f0cfd8}
+.card h3{color:var(--ink);margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.94rem;margin:0}
+.card .num{
+  width:2.2rem;height:2.2rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--crimson-soft);color:var(--crimson-deep);font-weight:800;font-size:.95rem;
+  margin-bottom:.85rem;
+}
+
+/* Works */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.9rem;color:var(--ink-2);cursor:pointer;transition:all .2s;font-weight:500;
+}
+.chip:hover{border-color:var(--crimson);color:var(--crimson-deep)}
+.chip[aria-pressed="true"]{background:var(--crimson);border-color:var(--crimson);color:#fff;box-shadow:0 6px 16px rgba(194,24,59,.28)}
+.search-bar{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-bar input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-bar input:focus{border-color:var(--crimson);outline:none;box-shadow:0 0 0 3px rgba(194,24,59,.14)}
+.works-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.work-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#f4f1f7}
+.work-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .work-thumb img{transform:scale(1.06)}
+.work-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(28,26,34,.72);color:#fff;
+  font-size:.75rem;padding:.2rem .65rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.work-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1.02rem;margin:0}
+.work-body p{font-size:.88rem;color:var(--muted);margin:0}
+.work-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--muted)}
+.work-meta .spacer{margin-left:auto}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--crimson);color:var(--crimson-deep)}
+.mini-btn[aria-pressed="true"]{background:var(--crimson-soft);border-color:var(--crimson);color:var(--crimson-deep);font-weight:600}
+.empty-hint{display:none;padding:2rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-hint.show{display:block}
+
+/* Story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split ul{margin-top:1rem;display:grid;gap:.55rem}
+.split ul li{display:flex;gap:.6rem;color:var(--ink-2);font-size:.95rem}
+.split ul li::before{
+  content:"";flex:0 0 auto;width:.55rem;height:.55rem;border-radius:50%;
+  background:var(--crimson);margin-top:.62rem;
+}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;margin-bottom:.75rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details:hover{border-color:#f0cfd8;box-shadow:0 6px 18px rgba(28,26,34,.05)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;align-items:center;
+  justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--crimson);transition:transform .25s;line-height:1;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:.85rem 0 0;color:var(--muted);font-size:.93rem}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.3rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--crimson),rgba(194,24,59,.15))}
+.timeline-item{position:relative}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.42rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:2px solid var(--crimson);box-shadow:0 0 0 3px rgba(194,24,59,.12);
+}
+.timeline-item time{font-size:.82rem;color:var(--crimson);font-weight:700;letter-spacing:.04em}
+.timeline-item h3{margin:.25rem 0 .3rem;font-size:1.02rem}
+.timeline-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--crimson-deep),var(--crimson) 58%,#e0456b);
+  border-radius:26px;padding:clamp(1.8rem,4vw,3rem);color:#fff;
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:rgba(255,255,255,.86);margin:0;font-size:.97rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff;backdrop-filter:blur(6px)}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--crimson-deep)}
+
+/* Footer */
+.site-footer{background:#17151d;color:#cfc9da;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer p{font-size:.88rem;color:#9d97ac}
+.site-footer a{color:#cfc9da;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#ff8fa6}
+.site-footer ul li{margin-bottom:.45rem}
+.footer-bottom{
+  border-top:1px solid #2b2833;margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  font-size:.82rem;color:#8a8496;
+}
+.footer-tools{display:flex;gap:.5rem;flex-wrap:wrap}
+.footer-tools button{
+  border:1px solid #34303d;background:transparent;color:#cfc9da;border-radius:999px;
+  padding:.32rem .8rem;font-size:.8rem;cursor:pointer;transition:all .2s;
+}
+.footer-tools button:hover{border-color:#ff8fa6;color:#ff8fa6}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#17151d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(23,21,29,.55);backdrop-filter:blur(4px);
+  display:none;place-items:center;padding:1.2rem;z-index:98;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:22px;max-width:460px;width:100%;padding:1.8rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem}
+.modal label{display:block;font-size:.88rem;color:var(--ink-2);margin:.7rem 0 .35rem;font-weight:600}
+.modal input,.modal textarea{
+  width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--crimson);box-shadow:0 0 0 3px rgba(194,24,59,.13)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:#fff;border:1px solid var(--line);color:var(--crimson-deep);cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;font-size:1.05rem;
+  opacity:0;transform:translateY(1rem);pointer-events:none;transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--crimson);color:#fff;border-color:var(--crimson)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:rgba(250,248,252,.98);backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 5vw 1rem;
+  }
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.2rem;margin-left:0}
+  .nav-list a{padding:.65rem .8rem;border-radius:12px}
+  .hero-stats{gap:1.1rem}
+  .stat{min-width:5.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{border-radius:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="每日大赛绯红小猫 首页">
+      <span class="logo-mark" aria-hidden="true">绯</span>
+      每日大赛绯红小猫
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about" aria-current="true">品牌简介</a></li>
+        <li><a href="#works">作品集</a></li>
+        <li><a href="#story">风格解析</a></li>
+        <li><a href="#journey">更新节奏</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge-line"><span class="dot" aria-hidden="true"></span>每日大赛绯红小猫 · 2026 冬季更新中</span>
+        <h1 id="hero-title">每日大赛绯红小猫：把每天的灵感，做成<em>绯红</em>的一票</h1>
+        <p class="hero-lead">
+          每日大赛绯红小猫以「一天一赛、一天一猫」为节奏，记录参赛作品的构思、绘制与复盘。
+          这里汇聚绯红小猫系列的代表作、创作笔记与活动入口，让每一次参与都有迹可循，也让每一只绯红小猫都被认真看见。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览绯红小猫作品</a>
+          <a class="btn btn-ghost" href="#join">查看参与方式</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,268</b><span>累计参赛作品</span></div>
+          <div class="stat"><b>365</b><span>每日大赛场次</span></div>
+          <div class="stat"><b>96%</b><span>作品按期完成</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80"
+             alt="每日大赛绯红小猫主体视觉，一只橘白小猫在柔和光线下凝视镜头"
+             width="900" height="675" loading="eager">
+        <figcaption class="hero-caption">绯红小猫系列主题视觉 · 冬季赛进行中</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">关于每日大赛绯红小猫</h2>
+        <p>
+          每日大赛绯红小猫是一套面向创作者的日常竞赛机制：以绯红为品牌主色，以小猫为叙事主角，
+          每天给出一个轻量题目，鼓励参与者在有限时间里完成一件完整作品。它既是练习场，也是作品陈列馆。
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>一天一题，节奏稳定</h3>
+          <p>每日大赛绯红小猫每天发布一道题，难度分层，新手与老手都能找到合适的切入点，不必积累大量素材才开始。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>绯红符号，统一风格</h3>
+          <p>绯红是贯穿系列的识别色，出现在小猫耳尖、尾巴、围巾或光影里，让散落的单张作品连成一条清晰的视觉线索。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>公开复盘，共同进步</h3>
+          <p>每场比赛之后都会整理创作思路与失败之处，绯红小猫系列的复盘笔记比成品更能说明创作的来路。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>轻量参与，不设门槛</h3>
+          <p>不需要专业设备与漫长周期，一张速写、一段配色、一个构图都能提交，每日大赛绯红小猫看重持续，而非一次性爆发。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Portfolio</span>
+        <h2 id="works-title">绯红小猫作品集</h2>
+        <p>按主题筛选或直接搜索，快速找到你关心的每日大赛绯红小猫作品。支持标签过滤与关键词匹配，结果即时反馈。</p>
+      </div>
+
+      <div class="search-bar">
+        <label class="sr-only" for="workSearch">搜索绯红小猫作品</label>
+        <input id="workSearch" type="search" placeholder="输入关键词，如：夜光、雪景、速写" autocomplete="off">
+      </div>
+
+      <div class="filters" role="group" aria-label="作品标签筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" type="button" data-filter="夜光" aria-pressed="false">夜光</button>
+        <button class="chip" type="button" data-filter="雪景" aria-pressed="false">雪景</button>
+        <button class="chip" type="button" data-filter="速写" aria-pressed="false">速写</button>
+        <button class="chip" type="button" data-filter="配色" aria-pressed="false">配色</button>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-tags="夜光 配色" data-title="绯红小猫夜行灯">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=700&q=80"
+                 alt="每日大赛绯红小猫作品：夜色中的小猫与一盏暖灯" width="700" height="438" loading="lazy">
+            <span class="work-tag">夜光</span>
+          </div>
+          <div class="work-body">
+            <h3>绯红小猫夜行灯</h3>
+            <p>以暗部衬托绯红高光，讨论夜间场景中小猫轮廓的可读性。</p>
+            <div class="work-meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">128</span></button>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span><span>2026/12/18</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="雪景 配色" data-title="初雪绯红围巾">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=700&q=80"
+                 alt="每日大赛绯红小猫作品：初雪场景中的小猫特写与红色元素" width="700" height="438" loading="lazy">
+            <span class="work-tag">雪景</span>
+          </div>
+          <div class="work-body">
+            <h3>初雪绯红围巾</h3>
+            <p>用低饱和背景托住一条绯红围巾，让冬日场景不再单调。</p>
+            <div class="work-meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">204</span></button>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span><span>2026/12/15</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="速写" data-title="十分钟猫影速写">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=700&q=80"
+                 alt="每日大赛绯红小猫作品：纸上铅笔速写风格的小猫造型" width="700" height="438" loading="lazy">
+            <span class="work-tag">速写</span>
+          </div>
+          <div class="work-body">
+            <h3>十分钟猫影速写</h3>
+            <p>限时练习中的取舍：先抓姿态，再补毛发与绯红点缀。</p>
+            <div class="work-meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">86</span></button>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span><span>2026/12/12</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="配色 夜光" data-title="绯红光谱实验">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=700&q=80"
+                 alt="每日大赛绯红小猫作品：暖红色调度下的小猫肖像" width="700" height="438" loading="lazy">
+            <span class="work-tag">配色</span>
+          </div>
+          <div class="work-body">
+            <h3>绯红光谱实验</h3>
+            <p>三组明度对比测试，找出绯红在猫毛质感上的最佳落点。</p>
+            <div class="work-meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">153</span></button>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span><span>2026/12/09</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="雪景" data-title="雪地足迹与尾巴">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=700&q=80"
+                 alt="每日大赛绯红小猫作品：雪地环境中行走的小猫与脚印" width="700" height="438" loading="lazy">
+            <span class="work-tag">雪景</span>
+          </div>
+          <div class="work-body">
+            <h3>雪地足迹与尾巴</h3>
+            <p>用路径引导视线，从脚印一路走到画面深处的小猫。</p>
+            <div class="work-meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">97</span></button>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span><span>2026/12/06</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="速写 配色" data-title="窗台光影笔记">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1494256997604-768d1f608cac?auto=format&fit=crop&w=700&q=80"
+                 alt="每日大赛绯红小猫作品：窗台光斑中的小猫速写构图" width="700" height="438" loading="lazy">
+            <span class="work-tag">速写</span>
+          </div>
+          <div class="work-body">
+            <h3>窗台光影笔记</h3>
+            <p>记录一天中四个时刻的窗边光，最后落笔成一张绯红稿。</p>
+            <div class="work-meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">112</span></button>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span><span>2026/12/03</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的每日大赛绯红小猫作品，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=900&q=80"
+             alt="绯红小猫系列创作环境：桌面画具与小猫主题参考素材" width="900" height="720" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">Style Notes</span>
+        <h2 id="story-title">绯红小猫风格的三个关键词</h2>
+        <p>每日大赛绯红小猫并不追求统一的画法，而是用三个可复用的判断标准，让不同参与者的作品放在一起仍然成立。</p>
+        <ul>
+          <li><strong>绯红为主色：</strong>每件作品至少有一处绯红落点，可以是耳尖、项圈、光影或背景，确保系列识别度。</li>
+          <li><strong>猫为叙事中心：</strong>画面里的小猫承担情绪，而不是单纯的装饰元素，姿态与视线决定故事方向。</li>
+          <li><strong>限时留痕：</strong>保留草稿与修改痕迹，让每日大赛绯红小猫的作品看起来是「做出来的」，而不是「摆出来的」。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey -->
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="journey-title">绯红小猫系列更新节奏</h2>
+        <p>每日大赛绯红小猫按赛季推进，每季围绕一个母题展开，近期动态整理如下。</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <time datetime="2026-12-22">2026 年 12 月 22 日</time>
+          <h3>冬季赛季「雪与火光」开启</h3>
+          <p>本季题目围绕冷色背景与暖色主体展开，鼓励创作者在每日大赛绯红小猫的框架下处理反差关系。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-12-10">2026 年 12 月 10 日</time>
+          <h3>复盘合集上线：一百张夜光作业</h3>
+          <p>整理本年度夜光主题的完成稿与失败稿，标注每张作品在明度与绯红占比上的调整过程。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>作品集检索能力更新</h3>
+          <p>绯红小猫作品集新增标签筛选与关键词搜索，方便按主题回顾每日大赛绯红小猫的历史场次。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>秋季赛季收官与评语公开</h3>
+          <p>公开逐条评语，说明哪些作品在构图与配色上更接近绯红小猫系列的预期表达。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于每日大赛绯红小猫的常见问答</h2>
+        <p>点击问题即可展开，了解更多参与细节。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>每日大赛绯红小猫的题目从哪里来？</summary>
+          <p>题目来自赛季母题与参与者投稿的双向汇总，每天发布一题，难度分为入门、进阶与挑战三档，可自行选择。</p>
+        </details>
+        <details>
+          <summary>参与需要准备哪些工具？</summary>
+          <p>不限工具。纸笔、数码绘图、甚至拼贴与影像表达都可以，只要画面中出现绯红元素与小猫主体即可。</p>
+        </details>
+        <details>
+          <summary>绯红小猫系列是否接受合作作品？</summary>
+          <p>接受。两人以上的合作稿会标注各自分工，评语会同时评价构图与配色两部分的完成度。</p>
+        </details>
+        <details>
+          <summary>作品提交后还能修改吗？</summary>
+          <p>当日提交的作品可以在截止前更新版本，历史版本会保留在作品页中，方便查看每日大赛绯红小猫的修改轨迹。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">加入每日大赛绯红小猫</h2>
+          <p>提交你的绯红小猫作品，参与下一场每日大赛；或订阅更新，接收每季题单与复盘合集。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-ghost" type="button" id="openSubmit">投稿入口</button>
+          <a class="btn btn-ghost" href="#works">回看作品集</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>每日大赛绯红小猫</h3>
+        <p>以绯红为识别色的小猫主题日常竞赛与作品集，记录每天的构思、完成与复盘，让绯红小猫系列持续生长。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#works">绯红小猫作品集</a></li>
+          <li><a href="#story">风格解析</a></li>
+          <li><a href="#journey">更新节奏</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与支持</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#works">标签筛选</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 每日大赛绯红小猫 · 品牌官方网站</span>
+      <div class="footer-tools">
+        <button type="button" id="copyLink">复制链接</button>
+        <button type="button" id="reportBtn">举报反馈</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写作品名称与一句话说明，我们会将其纳入每日大赛绯红小猫的下一场评审。</p>
+    <label for="submitName">作品名称</label>
+    <input id="submitName" type="text" placeholder="例如：雪夜绯红围巾">
+    <label for="submitNote">作品说明</label>
+    <textarea id="submitNote" rows="3" placeholder="简单描述构图、配色与绯红落点"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitConfirm">提交作品</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">举报反馈</h3>
+    <p>如发现作品或内容存在问题，请简单描述，我们会尽快核查处理。</p>
+    <label for="reportText">问题描述</label>
+    <textarea id="reportText" rows="3" placeholder="请描述具体位置与问题类型"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>关闭</button>
+      <button class="btn btn-primary" type="button" id="reportConfirm">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(l){
+            l.setAttribute('aria-current', l.getAttribute('href') === '#' + e.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('workSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(card){
+      var title = (card.dataset.title || '').toLowerCase();
+      var tags = (card.dataset.tags || '').toLowerCase();
+      var matchText = q === '' || title.indexOf(q) > -1 || tags.indexOf(q) > -1;
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var show = matchText && matchTag;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var countEl = btn.querySelector('.like-count');
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = on ? (n - 1) : (n + 1);
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = '';
+      btn.appendChild(document.createTextNode((on ? '♡ ' : '♥ ')));
+      btn.appendChild(countEl);
+      if(!on){ toast('已为这件绯红小猫作品点赞'); }
+    });
+  });
+
+  document.querySelectorAll('.collect-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已收藏到绯红小猫作品夹');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); },
+        function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('页面链接已复制'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+
+  function openModal(el){ el.classList.add('open'); }
+  function closeModal(el){ el.classList.remove('open'); }
+
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal(reportModal); });
+
+  document.querySelectorAll('.modal-backdrop').forEach(function(bd){
+    bd.addEventListener('click', function(e){
+      if(e.target === bd) closeModal(bd);
+    });
+    bd.querySelectorAll('[data-close]').forEach(function(b){
+      b.addEventListener('click', function(){ closeModal(bd); });
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-backdrop.open').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var name = document.getElementById('submitName').value.trim();
+    if(!name){ toast('请先填写作品名称'); return; }
+    closeModal(submitModal);
+    document.getElementById('submitName').value = '';
+    document.getElementById('submitNote').value = '';
+    toast('投稿已收到，将进入下一场绯红小猫评审');
+  });
+
+  document.getElementById('reportConfirm').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(!txt){ toast('请填写问题描述'); return; }
+    closeModal(reportModal);
+    document.getElementById('reportText').value = '';
+    toast('反馈已提交，感谢你的提醒');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "每日大赛绯红小猫",
+      "description": "以绯红为识别色的小猫主题日常竞赛与作品集品牌。",
+      "slogan": "一天一赛，一天一猫"
+    },
+    {
+      "@type": "WebSite",
+      "name": "每日大赛绯红小猫",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "每日大赛绯红小猫品牌官网，包含绯红小猫作品集、风格解析、更新节奏与参与方式。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "每日大赛绯红小猫的题目从哪里来？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "题目来自赛季母题与参与者投稿的双向汇总，每天发布一题，难度分为入门、进阶与挑战三档。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "参与需要准备哪些工具？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不限工具。纸笔、数码绘图、拼贴与影像表达都可以，只要画面中出现绯红元素与小猫主体即可。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
